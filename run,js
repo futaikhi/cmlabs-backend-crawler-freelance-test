@@ -1,0 +1,9 @@
+const crawlWebsite = require('./src/crawler/crawler');
+
+(async () => {
+    await crawlWebsite('https://cmlabs.co', 'cmlabs');
+    await crawlWebsite('https://sequence.day', 'sequence');
+    await crawlWebsite('https://brighton.co.id', 'brighton');
+
+    console.log('All crawling done!');
+})();
